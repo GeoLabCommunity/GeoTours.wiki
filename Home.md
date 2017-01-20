@@ -1,1 +1,1 @@
-Welcome to the GeoTours wiki!
+საქართველოს ტურები
